@@ -94,6 +94,7 @@ The application displays:
 - Improve model accuracy
 - Support letters (A-Z)
 - Better drawing interface
+- Cross-platform compatibility
 - Deploy as a web application
 
 ## Author
